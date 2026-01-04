@@ -12,7 +12,93 @@ body {
     width: 100%;
 }
 
+.bold {
+    font-weight: 900;
+}
+
+/* ===== Landing Page Universal Wide Styles */
+
 .wrapper {
     width: 80%;
     margin: 0 auto;
 }
+
+.background-full,
+.footer {
+    background-color: #1F2937;
+    width: 100%;
+}
+
+/* ===== Header Section ===== */
+
+header p {
+    font-size: 18px;
+    color: #F9FaF8;
+}
+
+header.logo {
+    color: #F9FaF8;
+    font-size: 24px;
+}
+
+header li {
+    color: #e5e7eb;
+    font-size: 18px;
+}
+
+/* ===== Hero Section ===== */
+
+.hero-section h1 {
+    font-size: 48px;
+    color: #F9FaF8;
+}
+
+.hero-section p {
+    color: #e5e7eb;
+    font-size: 18px;
+}
+
+button.primary {
+    background-color: #3882f6;
+    color: #F9FaF8;
+}
+
+/* ===== Info Section ===== */
+
+.info-section h2 {
+    font-size: 36px;
+    color: #1f2937;
+}
+
+/* ===== Quote Section ===== */
+
+.quote-section {
+    background-color: #e5e7eb;
+}
+
+.quote-section p:first-child {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+}
+
+/* ===== Modal Section ===== */
+
+.modal {
+    background-color: #3882f6;
+    color: #F9FaF8;
+}
+
+button.secondary {
+    background-color: #3882f6;
+    color: #F9FaF8;
+    border: 2px solid #F9FaF8;
+}
+
+/* ===== Footer Section ===== */
+
+.footer {
+    color: #e5e7eb;
+}
+
+/*  background color is paired with 'background-full' above */ 
