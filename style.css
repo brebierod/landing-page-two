@@ -21,24 +21,40 @@ body {
 .wrapper {
     width: 80%;
     margin: 0 auto;
+    max-width: 850px;
 }
 
 .background-full,
-.footer {
+footer {
     background-color: #1F2937;
     width: 100%;
 }
 
 /* ===== Header Section ===== */
 
+header {
+    display: flex;
+    justify-items: flex-start;
+    padding: 16px 0;
+}
+
 header p {
     font-size: 18px;
     color: #F9FaF8;
 }
 
-header.logo {
+header .logo {
     color: #F9FaF8;
     font-size: 24px;
+    margin-right: auto;
+}
+
+header ul {
+    list-style-type: none;
+    padding-left: 0;
+    display: flex;
+    justify-content: flex-end;
+    gap: 16px;
 }
 
 header li {
@@ -47,6 +63,29 @@ header li {
 }
 
 /* ===== Hero Section ===== */
+
+.hero-section {
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    gap: 24px;
+    padding: 100px 0;
+}
+
+.left-column,
+.right-column {
+    flex: 1 0 300px;
+}
+
+.right-column {
+    display: flex;
+    flex: 1 0 300px;
+    min-height: 200px;
+    background-color: gray;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+}
 
 .hero-section h1 {
     font-size: 48px;
@@ -61,25 +100,74 @@ header li {
 button.primary {
     background-color: #3882f6;
     color: #F9FaF8;
+    padding: 6px 24px;
+    border-radius: 7px;
+    margin: 12px 0;
+    font-weight: 700;
+}
+
+button.primary:hover {
+    background-color: #649cf7;
+    color: #F9FaF8;
 }
 
 /* ===== Info Section ===== */
 
+.info-section {
+    margin-top: 50px;
+    margin-bottom: 100px;
+    display: flex;
+    flex-flow: column;
+    align-items: center;
+}
+
 .info-section h2 {
     font-size: 36px;
     color: #1f2937;
+    text-align: center;
+    padding-bottom: 20px;
+}
+
+.info-cards {
+    display: flex;
+    flex-flow: row wrap;
+    width: 100%;
+    justify-content: center;
+    gap: 36px;
+    align-items: center;
+    margin: 24px;
+}
+
+.card {
+    width: 150px;
+    height: auto;
+}
+
+.figure {
+    border: 5px #649cf7 solid;
+    border-radius: 10px;
+    width: 150px;
+    height: 150px;
+    margin: 0 auto;
 }
 
 /* ===== Quote Section ===== */
 
 .quote-section {
     background-color: #e5e7eb;
+    padding: 100px 0;
+    width: 100%;
 }
 
 .quote-section p:first-child {
     font-size: 36px;
     color: #1F2937;
-    font-weight: 300;
+    font-weight: lighter;
+    text-align: left;
+}
+
+.quote-section p {
+    text-align: right;
 }
 
 /* ===== Modal Section ===== */
@@ -87,18 +175,54 @@ button.primary {
 .modal {
     background-color: #3882f6;
     color: #F9FaF8;
+    border-radius: 5px;;
+    width: 100%;
+    padding: 30px 10%;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-evenly;
+    gap: 24px;
+    margin: 50px 0;
+}
+
+div.modal.left-side {
+    flex: 1 1 300px;
+    max-width: 500px;
+}
+
+div.modal.right-side {
+    flex: 1;
 }
 
 button.secondary {
+    border: 2px solid #F9FaF8;
     background-color: #3882f6;
     color: #F9FaF8;
-    border: 2px solid #F9FaF8;
+    padding: 6px 24px;
+    border-radius: 7px;
+    margin: 12px 0;
+    font-weight: 700;
+    flex: 1 1 150px;
+    max-width: 150px;
 }
 
 /* ===== Footer Section ===== */
 
-.footer {
+footer {
     color: #e5e7eb;
 }
 
-/*  background color is paired with 'background-full' above */ 
+/*  background color is paired with 'background-full' above */
+
+@media (width <= 780px) {
+.wrapper {
+    width: 90%;
+}
+.quote-section p:first-child {
+    font-size: 20px;
+}
+
+    button.primary, button.secondary {
+        width: 100%;
+    }
+}
