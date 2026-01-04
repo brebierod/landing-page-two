@@ -210,6 +210,8 @@ button.secondary {
 
 footer {
     color: #e5e7eb;
+    text-align: center;
+    padding: 24px;
 }
 
 /*  background color is paired with 'background-full' above */
